@@ -78,7 +78,7 @@ Users can search for courses by entering the course name in the search field.
 
 ### Step 5: View Enrolled Courses
 After enrolling, users can see the courses they are enrolled in.  
-<img width="1553" height="698" alt="Capture-7" src="https://github.com/user-attachments/assets/cb73ea56-a3ce-426c-bd10-b4afaa67ef93" />
+<img width="1619" height="325" alt="Course 9" src="https://github.com/user-attachments/assets/462ce6ff-6b29-4bfa-93c5-c67031dca6fa" />
 
 ## Installation
 
